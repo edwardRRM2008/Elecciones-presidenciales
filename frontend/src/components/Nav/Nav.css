@@ -1,0 +1,17 @@
+.navbar-main {
+    background-color: rgb(243, 243, 243);
+    border-bottom: 25px solid rgb(207, 0, 0);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar-main .logo-certus {
+    height: 60px;
+}
+
+.titulo-elecciones {
+    flex: 1;
+    margin-left: 1rem;
+}

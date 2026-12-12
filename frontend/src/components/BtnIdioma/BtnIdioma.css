@@ -1,0 +1,16 @@
+.btn-idioma {
+    min-width: 7.5rem;
+    padding: 0.65rem 1rem;
+    border: 1px solid rgb(0, 105, 148);
+    border-radius: 0.35rem;
+    color: rgb(0, 81, 114);
+    background-color: white;
+    font: 600 0.95rem Arial, Helvetica, sans-serif;
+}
+
+.btn-idioma:hover,
+.btn-idioma:focus-visible {
+    cursor: pointer;
+    color: white;
+    background-color: rgb(0, 105, 148);
+}

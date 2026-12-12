@@ -1,0 +1,165 @@
+:root {
+	--rojo-peru: #b3241f;
+	--azul-onpe: #001e3e;
+	--gris-fondo: #d9d9d9;
+	--blanco: #ffffff;
+}
+
+.votacion-page {
+	font-family: Arial, sans-serif;
+	background-color: var(--gris-fondo);
+	color: #222;
+}
+
+.main-container {
+	width: 100%;
+	margin: 0px auto;
+	padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cedula-digital {
+	display: flex;
+	gap: 5px;
+	overflow-x: auto;
+}
+
+.columna-voto {
+	background: var(--blanco);
+	border-bottom: 2px solid #ffffff;
+	min-width: 320px;
+}
+
+.cabecera-columna {
+	background-color: var(--azul-onpe);
+	color: white;
+	text-align: center;
+	padding: 20px 5px;
+	font-size: 1rem;
+	font-weight: bold;
+	min-height: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.fila-partido {
+	display: flex;
+	align-items: center;
+	border-bottom: 1px solid #b0b0b0;
+	height: 85px;
+	transition: background 0.2s;
+}
+
+.fila-partido.opcion-bloqueada {
+	background-color: #f9f9f9;
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+.img-contenedor {
+	width: 55px;
+	height: 55px;
+	margin: 0px 5px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.img-contenedor img {
+	width: 100%;
+	height: 100%;
+}
+
+.logo-partido {
+	object-fit: contain;
+}
+
+.candidato-partido {
+	object-fit: cover;
+	border-radius: 50%;
+}
+
+.nombre-p {
+	flex: 1;
+	font-size: 1rem;
+	padding: 10px;
+}
+
+.recuadro-voto {
+	width: 50px;
+	height: 100%;
+	display: flex;
+	border: 1px solid rgb(182, 182, 182);
+	justify-content: center;
+	align-items: center;
+	cursor: pointer;
+	font-size: 40px;
+	color: var(--rojo-peru);
+	background: var(--blanco);
+}
+
+.preferenciales input {
+	border: 1px solid rgb(167, 167, 167);
+}
+
+.input-num {
+	width: 30px;
+	height: 30px;
+	text-align: center;
+	font-size: 1rem;
+	font-weight: bold;
+}
+
+.btn-enviar {
+	width: 100%;
+	max-width: 450px;
+	margin: 20px auto;
+	background-color: #00ac39;
+	color: white;
+	border: none;
+	padding: 20px 40px;
+	font-size: 1rem;
+	border-radius: 30px;
+	font-weight: bold;
+	cursor: pointer;
+	display: block;
+}
+
+.btn-enviar:hover:not(:disabled) {
+	background-color: #006f25;
+}
+
+.btn-enviar:disabled {
+	opacity: 0.7;
+	cursor: not-allowed;
+}
+
+.btn-resultados {
+	background-color: #002e5f;
+	color: white;
+	padding: 30px 5px;
+	text-decoration: none;
+	border-radius: 20px;
+	font-size: 16px;
+	transition: background 0.3s;
+	width: 120px;
+	margin: auto;
+	border: none;
+	cursor: pointer;
+}
+
+.btn-resultados:hover {
+	background-color: #0e26ff;
+}
+
+@media (max-width: 800px) {
+	.cedula-digital {
+		flex-direction: column;
+	}
+
+	.columna-voto {
+		min-width: 100%;
+	}
+}

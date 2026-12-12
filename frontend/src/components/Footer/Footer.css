@@ -1,0 +1,21 @@
+.footer {
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
